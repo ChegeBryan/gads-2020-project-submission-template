@@ -1,3 +1,5 @@
+
+
 <!-- Change title below -->
 
 # gads-2020-project-submission-template
@@ -21,5 +23,5 @@
 ## Translation code
 
 ```
-Your translations code can rest here
+Your translation code can rest here
 ```
